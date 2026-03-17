@@ -1,6 +1,4 @@
--- ============================================
--- LIBRARY MANAGEMENT SYSTEM - MySQL Workbench
--- ============================================
+
 
 CREATE DATABASE IF NOT EXISTS library_db;
 USE library_db;
@@ -119,7 +117,7 @@ CREATE TABLE borrow_records (
     FOREIGN KEY (library_item_id) REFERENCES library_items(id) ON DELETE CASCADE
 );
 
--- Sample Admin User (password: admin123)
+-- Sample Admin User (password: password)
 INSERT INTO users (name, username, email, password, role, created_at, updated_at) VALUES
 ('Admin User', 'admin', 'admin@library.com', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'admin', NOW(), NOW());
 
